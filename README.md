@@ -3,7 +3,7 @@
 [![Last release date](https://img.shields.io/github/release-date/andystewart999/ha_transportnsw)](https://github.com/andystewart999/ha_transportnsw/releases)
 [![Contributors](https://img.shields.io/github/contributors/andystewart999/ha_transportnsw)](https://github.com/andystewart999/ha_transportnsw/graphs/contributors)
 [![Project license](https://img.shields.io/github/license/andystewart999/ha_transportnsw)](https://github.com/andystewart999/ha_transportnsw/blob/master/LICENSE)
-![hacs](https://img.shields.io/badge/hacs-standard_installation-darkorange.svg)
+[![Marketplace](https://img.shields.io/badge/marketplace-yes-7C4DFF)](https://www.home-assistant.io/integrations/marketplace/)
 ![type](https://img.shields.io/badge/type-custom_component-forestgreen.svg)
 
 
